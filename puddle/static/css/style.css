@@ -37,3 +37,28 @@ body{
     display: flex;
     gap:15px;
 }
+
+/* Styling for the footer */
+footer{
+    display:flex;
+    background-color: rgb(1, 2, 58);
+    color:#fff;
+    height: auto;
+    padding:20px;
+}
+
+.about{
+    display: flex;
+    flex-basis: 80%;
+    flex-direction: column;
+}
+.menu{
+    display: flex;
+    flex-basis: 20%;
+    flex-direction: column;
+}
+
+.menu a{
+    color: #fff;
+    text-decoration: none;
+}
