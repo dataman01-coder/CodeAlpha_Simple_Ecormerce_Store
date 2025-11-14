@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    {% load static %}
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{% endblock %} | puddle</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 <body>
     <div class="container">
         <div class="head">
             <div class="puddle">Puddle</div>
-            <div class="right-dead">
+            <div class="right-head">
                 <a href="">New Item</a>
                 <a href="">Browse</a>
                 <a href="">Sign up</a>
